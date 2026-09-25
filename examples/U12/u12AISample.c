@@ -19,7 +19,7 @@ It is also included in the Makefile.
 // All U12 commands are 8 bytes.
 #define U12_COMMAND_LENGTH 8
 
-/* LabJack Related Helper Functions Protoypes */
+/* LabJack Related Helper Functions Prototypes */
 
 int writeRead(HANDLE devHandle, BYTE * sendBuffer, BYTE * recBuffer );
 

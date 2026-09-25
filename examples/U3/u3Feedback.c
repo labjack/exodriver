@@ -110,7 +110,7 @@ int configIO_example(HANDLE hDevice, int enable, int *isDAC1Enabled)
 
         fioAnalog = 3;  //Setting FIO0 (bit 0) and FIO1 (bit 1) to analog input.  Note that
                         //hardware version 1.30, U3-HV models will always have FIO0-4 set as
-                        //analog inputs, and will ignore setting chages.  In this case, FIO2
+                        //analog inputs, and will ignore setting changes.  In this case, FIO2
                         //and FIO3 will ignore the the digital setting and still be analog
                         //inputs.
     }

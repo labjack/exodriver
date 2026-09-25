@@ -174,7 +174,7 @@ To reload the udev rules, the following command works on most systems:
 
     $ sudo udevadm control --reload-rules
 
-Older vesions of udevadm (e.g., the version included in Ubuntu 8.04) use an
+Older versions of udevadm (e.g., the version included in Ubuntu 8.04) use an
 underscore instead of a dash: "--reload_rules" instead of "--reload-rules":
 
     $ sudo udevadm control --reload_rules

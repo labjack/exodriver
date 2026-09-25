@@ -44,7 +44,7 @@ BYTE calculateChecksum8(BYTE* buffer);
 // Takes a buffer and length, and calculates the checksum16 of the buffer.
 int calculateChecksum16(BYTE* buffer, int len);
 
-/* LabJack Related Helper Functions Protoypes */
+/* LabJack Related Helper Functions Prototypes */
 
 // Demonstrates how to build the CommConfig packet.
 void buildCommConfigBytes(BYTE * sendBuffer);

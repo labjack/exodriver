@@ -34,7 +34,7 @@ BYTE calculateChecksum8(BYTE* buffer);
 // Takes a buffer and length, and calculates the checksum16 of the buffer.
 int calculateChecksum16(BYTE* buffer, int len);
 
-/* LabJack Related Helper Functions Protoypes */
+/* LabJack Related Helper Functions Prototypes */
 
 // Demonstrates how to build the ConfigU3 packet.
 void buildConfigU3Bytes(BYTE * sendBuffer);
