@@ -44,7 +44,7 @@ int checkResponseForErrors(BYTE * recBuffer);
 // Demonstrates how to parse the response of CommConfig.
 void parseCommConfigBytes(BYTE * recBuffer);
 
-int main() {
+int main(void) {
     // Setup the variables we will need.
     int r = 0; // For checking return values
     HANDLE devHandle = 0;

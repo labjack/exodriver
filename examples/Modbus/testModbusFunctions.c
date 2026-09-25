@@ -5,7 +5,7 @@
 #include <stdio.h>
 #include "modbus.h"
 
-int main() {
+int main(void) {
     int i;
     
     printf("Modbus Function tests:\n\n");

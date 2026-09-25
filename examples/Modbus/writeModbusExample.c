@@ -40,7 +40,7 @@
 // Write Holding Register Response Packets are always 12 bytes
 #define WRITE_REGISTER_REC_LENGTH 12
 
-int main() {
+int main(void) {
     HANDLE devHandle;
     int i;
     int r = 0; // For checking return values
