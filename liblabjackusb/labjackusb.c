@@ -459,7 +459,7 @@ static bool LJUSB_isMinFirmware(HANDLE hDevice, unsigned long ProductID)
     case DIGIT_PRODUCT_ID:
         return true;
     default:
-        fprintf(stderr, "Firmware check not supported for product ID %ld\n", ProductID);
+        fprintf(stderr, "Firmware check not supported for product ID %lu\n", ProductID);
         return false;
     }
 }
