@@ -21,7 +21,7 @@
 // Read Holding Register Packets are always 14 bytes over USB
 #define READ_REGISTER_SEND_LENGTH 14
 
-int main() {
+int main(void) {
     HANDLE devHandle;
     int i;
     int r = 0; // For checking return values

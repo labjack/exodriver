@@ -45,9 +45,9 @@ int checkResponseForErrors(BYTE * recBuffer);
 // Demonstrates how to parse the response of ConfigU3.
 void parseConfigU3Bytes(BYTE * recBuffer);
 
-int main() {
+int main(void) {
     // Setup the variables we will need.
-    int r = 0; // For checking return values
+    unsigned long r = 0; // For checking return values
     HANDLE devHandle = 0;
     BYTE sendBuffer[CONFIGU3_COMMAND_LENGTH], recBuffer[CONFIGU3_RESPONSE_LENGTH];
 
