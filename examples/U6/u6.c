@@ -672,7 +672,7 @@ long eAIN(HANDLE Handle, u6CalibrationInfo *CalibrationInfo, long ChannelP, long
         return -1;
     }
 
-    //Checking if single ended or differential readin
+    //Checking if single ended or differential reading
     if( ChannelN == 0 || ChannelN == 15 )
     {
         //Single ended reading

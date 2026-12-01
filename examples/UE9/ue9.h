@@ -124,7 +124,7 @@ void closeUSBConnection( HANDLE hDevice);
 //Closes a HANDLE to a UE9 device.
 
 long getTickCount( void);
-//Returns the number of milliseconds that has elasped since the system was
+//Returns the number of milliseconds that has elapsed since the system was
 //started.
 
 long getCalibrationInfo( HANDLE hDevice,
@@ -303,7 +303,7 @@ long eAIN( HANDLE Handle,
 //Voltage = Returns the analog input reading, which is generally a voltage.
 //Range = Pass a constant specifying the voltage range.
 //Resolution = Pass 12-17 to specify the resolution of the analog input reading,
-//             and 18 for a high-res reading from UE9-Pro.  0-11 coresponds to
+//             and 18 for a high-res reading from UE9-Pro.  0-11 corresponds to
 //             12-bit.
 //Settling = Pass 0 for default settling.  This parameter adds extra settling
 //           before the ADC conversion of about Settling times 5 microseconds.
@@ -454,7 +454,7 @@ long ehDIO_Feedback( HANDLE hDevice,
                      uint8 channel,
                      uint8 direction,
                      uint8 *state);
-//Used by the eDI and eDO easy funtions.  This function takes the same
+//Used by the eDI and eDO easy functions.  This function takes the same
 //parameters as eDI and eDO (as bytes), with the additional parameter of
 //channel, and will perform the Feedback low-level function call.  Returns -1 on
 //error, 0 on success.
