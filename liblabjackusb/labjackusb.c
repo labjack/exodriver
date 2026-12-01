@@ -467,7 +467,11 @@ static bool LJUSB_isMinFirmware(HANDLE hDevice, unsigned long ProductID)
 static bool LJUSB_libusb_initialize(void)
 {
     if (!gIsLibUSBInitialized) {
+#if LIBUSB_API_VERSION >= 0x0100010A
+        int r = libusb_init_context(&gLJContext, NULL, 0);
+#else
         int r = libusb_init(&gLJContext);
+#endif
         if (r < 0) {
             fprintf(stderr, "failed to initialize libusb\n");
             LJUSB_libusbError(r);
